@@ -75,8 +75,10 @@ int yywrap() {
 # INPUT
  # a = 10 + 20
 # OUTPUT
-<img width="1673" height="940" alt="image" src="https://github.com/user-attachments/assets/e82be711-ad0b-400e-8499-55cf58e23309" />
+<img width="1160" height="701" alt="Screenshot 2026-12-10 151817" src="https://github.com/user-attachments/assets/77985c90-7a28-4c42-a03d-3e950104d3ae" />
 
 
-# RESULT
+# RESULt:
+
+
 ## The lexical analyzer is implemented using lex and the output is verified.
